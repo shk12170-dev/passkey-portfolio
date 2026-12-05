@@ -2,6 +2,8 @@
 
 1번 과제(`index.html`)의 공개 소개 페이지는 그대로 두고, 패스키(WebAuthn)로만 열리는 비공개 영역을 추가했다. 비밀번호는 어디에도 없다.
 
+> **확인 범위 안내:** 이 저장소에서 확인할 결과물은 과제 8의 패스키(WebAuthn) 인증과 비공개 영역입니다. 공개 소개 페이지(`index.html`)는 ALEPH 1번 과제 결과물을 손대지 않고 둔 것으로, 제 지원서·포트폴리오의 근거 자료가 아닙니다. 지원용 포트폴리오는 https://portfolio-iota-pink-24.vercel.app/ 에 있습니다.
+
 ## 제출물
 
 - 결과물 URL: https://passkey-portfolio.vercel.app
